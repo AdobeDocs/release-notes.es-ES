@@ -3,19 +3,19 @@ title: Notas de la versión central
 description: Busque vínculos a las notas de la versión de la aplicación Experience Cloud. Vea nuevos vídeos de tutoriales, lea artículos de asistencia y busque recursos de autoayuda en Experience League.
 doc-type: release notes
 last-update: December 2026
-last-substantial-update: 2026-12-16
+last-substantial-update: 2026-12-17
 author: mfrei
 mini-toc-levels: 2
-source-git-commit: 8c7d3bfff3cf0f0996ddf41f7727fb75bc3b5526
+source-git-commit: e1600088a9e2e8b092207dc180c7aa4e0b827597
 workflow-type: tm+mt
-source-wordcount: '39939'
+source-wordcount: '39989'
 ht-degree: 10%
 ---
 # [!DNL CX Enterprise] notas de la versión central: diciembre de 2026 {#top}
 
 Esta página le ayuda a encontrar lo último:
 
-* [Notas de la versión](#application-release-notes): un resumen de todas las aplicaciones de [!DNL CX Enterprise] (actualizado el **16 de diciembre de 2026**)
+* [Notas de la versión](#application-release-notes): un resumen de todas las aplicaciones de [!DNL CX Enterprise] (actualizado el **17 de diciembre de 2026**)
 * [Últimos vídeos y artículos de soporte técnico](#articles) por aplicación
 
 Para buscar y registrarse en eventos, visite [Eventos de Experience League](https://experienceleague.adobe.com/es/events).
@@ -30,10 +30,11 @@ La siguiente tabla se actualiza con frecuencia. Muestra las actualizaciones de f
 
 **Importante:** Esta tabla no pretende ser una fuente completa de información de la versión. Algunas aplicaciones se lanzan semanalmente. Consulte con frecuencia la página de notas de la versión de cada aplicación para obtener información completa sobre la versión.
 
-Última actualización: **16 de diciembre de 2026**
+Última actualización: **17 de diciembre de 2026**
 
 | Fecha de la versión | Aplicación | URL de las notas de la versión | Novedades |
 | ------------- | ------------- | ------------- | ------------- |
+| 15 de diciembre de 2026 | **[!DNL Adobe Analytics]** | [[!DNL Analytics]  Notas de la versión](https://experienceleague.adobe.com/es/docs/analytics/release-notes/latest){target="_blank"} | <ul><li>**Los datos DMA en las fuentes de datos:** a partir del 31 de marzo de 2027, `geo_dma` y `m_geo_dma` permanecen en los archivos de fuente de datos, pero se rellenan únicamente para las organizaciones con un acuerdo de licencia de Nielsen; de lo contrario, contienen cadenas vacías (15 de diciembre)</li></ul>[Tutoriales y artículos de soporte técnico](#tutorials-analytics) |
 | 14 de diciembre de 2026 | **[!DNL Adobe Workfront Fusion]** | [Actividad de la versión de Adobe Workfront Fusion](https://experienceleague.adobe.com/es/docs/workfront-fusion/using/fusion-release-activity/fusion-release-activity){target="_blank"} | <ul><li>Conector de Acrobat Analyzer para extraer valores y comprobar el estado del procesamiento de documentos</li><li>Conexión de código de autorización de OAuth 2.0 para Veeva Vault</li><li>Conector del agente de copiloto de GitHub</li><li>Configuración de Scenario Designer, diseños personales, favoritos y notas de lienzo</li></ul>[Tutoriales y artículos de soporte técnico](#tutorials-workfront) |
 | 11 de diciembre de 2026 | **[!DNL Adobe Target]** | [[!DNL Adobe Target]  Notas de la versión](https://experienceleague.adobe.com/es/docs/target/using/release-notes/release-notes){target="_blank"} | <ul><li>**26.12.2:** [Prioridades procesables](https://experienceleague.adobe.com/es/docs/target/using/activities/actionable-priorities): centralice las decisiones de cuenta, las acciones de prueba en directo, las ubicaciones de alto tráfico, las capacidades de personalización no utilizadas y las audiencias no utilizadas (11 de diciembre)</li><li>**26.12.2:** Los titulares de estado de actividad de AI Insights muestran el estado de prueba, recomendación y advertencia para las actividades A/B manuales aptas (11 de diciembre)</li><li>**26.12.2:** mejoró los diagnósticos de carga de fuentes de Recommendations, que incluyen una conexión de prueba, motivos de elementos erróneos, historial de carga y ayuda de [!DNL Coworker] (11 de diciembre)</li><li>**26.12.2:** detalles fijos del segmento que se superponen en el panel lateral de los informes automatizados de segmentos (11 de diciembre)</li><li>**26.12.1:** Pregunte al menú [!DNL Coworker] por cada audiencia de la biblioteca de audiencias y por cada oferta de código de la biblioteca de ofertas</li><li>**26.11.1:** [!DNL Coworker] puntos de entrada en la lista Actividades: un botón Revisar mis pruebas en directo y un menú Preguntar [!DNL Coworker] en cada actividad</li></ul>[Tutoriales y artículos de soporte técnico](#tutorials-target) |
 | 10 de diciembre de 2026 | **[!DNL Adobe Experience Manager]as a Cloud Service** | [Notas de la versión actuales de Adobe Experience Manager as a Cloud Service](https://experienceleague.adobe.com/es/docs/experience-manager-cloud-service/content/release-notes/release-notes/release-notes-current){target="_blank"} | <ul><li>**2026.12.0:** la extensión del explorador del Asesor de contenido de AEM está disponible de forma general para insertar recursos y representaciones de Dynamic Media en aplicaciones de creación compatibles</li><li>**2026.12.0:** [!DNL CX Enterprise Coworker] puede investigar errores de publicación y replicación y recomendar acciones correctivas</li><li>**Assets:** Digital Rights Management con tecnología de IA tiene disponibilidad limitada para determinados clientes de Norteamérica; la eliminación en segundo plano está disponible mediante una habilidad beta de colaborador</li><li>**Forms:** creación de comunicaciones interactivas en lenguaje natural; los autores pueden crear plantillas y fragmentos XDP en Forms Manager y editarlos en el Editor de comunicaciones interactivas</li><li>**Foundation:** compatibilidad con Java 25, direcciones IP de CDN administradas por Adobe adicionales, OpenTelemetry para APM, actualizaciones para el reenvío de registros de CDN y API de Java obsoletas</li></ul>[Tutoriales y artículos de soporte técnico](#tutorials-aem) |
@@ -879,7 +880,7 @@ Consulte los tutoriales y artículos de asistencia más recientes sobre Experien
 
 | Publicadas | Aplicaciones | Nombre | Tipo | Descripción |
 | ---------- | ---------- | ---------- | ---------- | ---------- |
-| Diciembre de 2026 | [!DNL Journey Optimizer] | [Introducción a Adobe Journey Optimizer Loyalty para especialistas en marketing](https://experienceleague.adobe.com/en/courses/ajo-get-started-with-adobe-journey-optimizer-loyalty-for-marketers){target="_blank"} | Curso | Aprenda a configurar e iniciar desafíos de lealtad personalizados por IA, crear contenido y recorridos, y medir el rendimiento de los desafíos con informes e Información de lealtad. |
+| Diciembre de 2026 | [!DNL Journey Optimizer] | [Introducción a Adobe Journey Optimizer Loyalty para especialistas en marketing](https://experienceleague.adobe.com/es/courses/ajo-get-started-with-adobe-journey-optimizer-loyalty-for-marketers){target="_blank"} | Curso | Aprenda a configurar e iniciar desafíos de lealtad personalizados por IA, crear contenido y recorridos, y medir el rendimiento de los desafíos con informes e Información de lealtad. |
 | Noviembre de 2026 | [!DNL Journey Optimizer] | [Ayudante de IA para información general sobre la generación de contenido](https://experienceleague.adobe.com/es/docs/journey-optimizer-learn/tutorials/content-management/ai-assistant/ai-assistant-for-content-generation-overview){target="_blank"} | Vídeo | Descubra cómo el asistente de IA para la generación de contenido ayuda a los especialistas en marketing sugiriendo de forma proactiva variaciones de contenido tanto para texto como para imágenes. |
 | Noviembre de 2026 | [!DNL Journey Optimizer] | [Introducción a la creación de un recorrido](https://experienceleague.adobe.com/es/docs/journey-optimizer-learn/tutorials/journeys/introduction-to-building-a-journey){target="_blank"} | Vídeo | Aprenda los conceptos básicos para construir un recorrido en el lienzo de recorrido. Se ha actualizado para la interfaz actual. |
 | Noviembre de 2026 | [!DNL Journey Optimizer] | [Roles y la interfaz de usuario](https://experienceleague.adobe.com/es/docs/journey-optimizer-learn/tutorials/introduction-to-journey-optimizer/roles-and-the-user-interface-feature-video){target="_blank"} | Vídeo | Obtenga información sobre cómo navegar por [!DNL Journey Optimizer], comprender las cuatro funciones de usuario clave y encontrar las herramientas y la configuración relevantes para su función, incluido cómo las organizaciones, los entornos limitados y los permisos configuran el espacio de trabajo. |
